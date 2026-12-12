@@ -647,9 +647,9 @@
    "repo": "docker.io/smartgic/ovos-messagebus"
   },
   "phal": {
-   "built": "2026-12-08T18:10:55Z",
-   "constraints_ref": "b4bf987b5f012ea75837798c1161b2f7542ec8e4",
-   "digest": "sha256:672f807b6f839126cc51e86f344f6080ddddae84b3c8b6c775fe41e838322b34",
+   "built": "2026-12-12T11:19:58Z",
+   "constraints_ref": "9b1f9c95fe22a44e3ef4b0a5f7bb5add79f6273f",
+   "digest": "sha256:78a4003f69aec64c9145b9aba9dbf03051caa39d622ac692a2216df518bcf495",
    "mirror": "ghcr.io/openvoiceos/ovos-docker/ovos-phal",
    "packages": [
     "CacheControl",
@@ -741,9 +741,9 @@
    "repo": "docker.io/smartgic/ovos-phal"
   },
   "phal-admin": {
-   "built": "2026-12-08T18:10:55Z",
-   "constraints_ref": "b4bf987b5f012ea75837798c1161b2f7542ec8e4",
-   "digest": "sha256:ba08218d8a99f6518b5cf5add41c39af1e3924212d7c08286060c0579e70a47e",
+   "built": "2026-12-12T11:19:58Z",
+   "constraints_ref": "9b1f9c95fe22a44e3ef4b0a5f7bb5add79f6273f",
+   "digest": "sha256:68f52168bea655a4ee6dcc2439815b858376b2ddea1d8b4cb03d6481869830e8",
    "mirror": "ghcr.io/openvoiceos/ovos-docker/ovos-phal-admin",
    "packages": [
     "CacheControl",
@@ -3997,6 +3997,6 @@
    "repo": "docker.io/smartgic/ovos-sound-base"
   }
  },
- "ovos_releases_ref": "b4bf987b5f012ea75837798c1161b2f7542ec8e4",
- "updated": "2026-12-08T18:10:55Z"
+ "ovos_releases_ref": "9b1f9c95fe22a44e3ef4b0a5f7bb5add79f6273f",
+ "updated": "2026-12-12T11:19:58Z"
 }
