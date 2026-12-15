@@ -3810,9 +3810,9 @@
    "repo": "docker.io/smartgic/ovos-skill-wolfie"
   },
   "skill-wordnet": {
-   "built": "2026-12-14T19:20:14Z",
-   "constraints_ref": "1cf06123b946bfd4d2019016d7743cd58a58ef3e",
-   "digest": "sha256:ba61ca93c8d5a347971f1e7e6fce059ed3f655d5824915fc2353d5134f831777",
+   "built": "2026-12-15T00:45:35Z",
+   "constraints_ref": "8a1883ea1954b5e21ba4eeae4da58daa88c7e954",
+   "digest": "sha256:50ef5d9ca82d00e81155c37a51bd2f9ee252d3030b5f2a7624f0cf2a23b14ac3",
    "mirror": "ghcr.io/openvoiceos/ovos-docker/ovos-skill-wordnet",
    "packages": [
     "CacheControl",
@@ -3997,6 +3997,6 @@
    "repo": "docker.io/smartgic/ovos-sound-base"
   }
  },
- "ovos_releases_ref": "1cf06123b946bfd4d2019016d7743cd58a58ef3e",
- "updated": "2026-12-14T19:20:14Z"
+ "ovos_releases_ref": "8a1883ea1954b5e21ba4eeae4da58daa88c7e954",
+ "updated": "2026-12-15T00:45:35Z"
 }
