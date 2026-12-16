@@ -67,6 +67,25 @@ The images run on Docker or on Podman.
 The same images, with the same tags and digests, are available from the mirror
 `ghcr.io/openvoiceos/ovos-docker`. Use the mirror if Docker Hub limits your pulls.
 
+### Host user ID
+
+The images run as user `ovos`, uid and gid 1000 (the `USER_UID` and `USER_GID` build
+arguments), except `ovos-phal-admin`, which runs as root and is not affected by them. With Docker, give that uid read and write access to the bind-mounted
+directories. With rootless Podman the compose files use
+`userns_mode: keep-id:uid=${OVOS_USER_UID:-1000},gid=${OVOS_USER_GID:-1000}`, which maps
+the user who runs `podman` onto that image user, so a host uid other than 1000 works with
+no change and the files belong to that user. Set `OVOS_USER_UID` and `OVOS_USER_GID` only
+if you built the images with other ids.
+
+### Rootless Podman and the OOM score
+
+A container started by rootless Podman cannot lower its OOM score below the one of the
+process that starts it, so the message bus's `oom_score_adj: -500` fails there with
+`write to /proc/self/oom_score_adj: Permission denied`. The value is
+`OVOS_MESSAGEBUS_OOM_SCORE_ADJ` (default `-500`, unchanged for Docker); the installer
+sets it to the score of your user's systemd manager under rootless Podman. Set it
+yourself if you run the compose files by hand.
+
 ### Tags
 
 | Tag | Content |

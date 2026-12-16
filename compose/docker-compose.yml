@@ -1,6 +1,6 @@
 ---
 x-podman: &podman
-  userns_mode: keep-id
+  userns_mode: "keep-id:uid=${OVOS_USER_UID:-1000},gid=${OVOS_USER_GID:-1000}"
   # A minimal init (PID 1) reaps the children a service may spawn and forwards signals.
   init: true
   security_opt:
@@ -9,7 +9,7 @@ x-podman: &podman
 # Services that only talk to the message bus need no Linux capability at all:
 # drop every capability and forbid privilege escalation.
 x-hardened: &hardened
-  userns_mode: keep-id
+  userns_mode: "keep-id:uid=${OVOS_USER_UID:-1000},gid=${OVOS_USER_GID:-1000}"
   init: true
   cap_drop:
     - ALL
@@ -111,7 +111,7 @@ services:
   ovos_messagebus:
     <<: [*hardened, *resource-limits]
     # the bus is the last thing the kernel should kill
-    oom_score_adj: -500
+    oom_score_adj: ${OVOS_MESSAGEBUS_OOM_SCORE_ADJ:--500}
     container_name: ovos_messagebus
     hostname: ovos_messagebus
     restart: unless-stopped

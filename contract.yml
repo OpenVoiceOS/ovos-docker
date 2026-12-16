@@ -154,6 +154,13 @@ env:
     required: true
     compose_files:
       - docker-compose.yml
+  OVOS_MESSAGEBUS_OOM_SCORE_ADJ:
+    required: false
+    compose_files:
+      - docker-compose.macos.yml
+      - docker-compose.server.yml
+      - docker-compose.windows.yml
+      - docker-compose.yml
   OVOS_PERSONA_FOLDER:
     required: true
     compose_files:
@@ -173,6 +180,28 @@ env:
     required: true
     compose_files:
       - docker-compose.gui.yml
+      - docker-compose.macos.yml
+      - docker-compose.server.yml
+      - docker-compose.skills-extra.yml
+      - docker-compose.skills.yml
+      - docker-compose.windows.yml
+      - docker-compose.yml
+  OVOS_USER_GID:
+    required: false
+    compose_files:
+      - docker-compose.gui.yml
+      - docker-compose.hivemind.yml
+      - docker-compose.macos.yml
+      - docker-compose.server.yml
+      - docker-compose.skills-extra.yml
+      - docker-compose.skills.yml
+      - docker-compose.windows.yml
+      - docker-compose.yml
+  OVOS_USER_UID:
+    required: false
+    compose_files:
+      - docker-compose.gui.yml
+      - docker-compose.hivemind.yml
       - docker-compose.macos.yml
       - docker-compose.server.yml
       - docker-compose.skills-extra.yml

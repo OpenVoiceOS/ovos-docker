@@ -33,6 +33,10 @@ jobs:
       - run: python3 scripts/contract.py
       # the gate is only worth having if it reads the compose files the way compose does
       - run: python3 scripts/test_contract.py
+      # the images must build with any user id: nothing may write 1000 down but the build arguments
+      - run: python3 scripts/test_dockerfile_ids.py
+      # a container started by rootless Podman cannot lower its OOM score
+      - run: python3 scripts/test_compose_rootless.py
 
   select:
     name: Affected targets
