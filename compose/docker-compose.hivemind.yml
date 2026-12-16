@@ -75,3 +75,7 @@ services:
     depends_on:
       hivemind_listener:
         condition: service_started
+    # Nothing to probe: the image runs "sleep infinity". Without this the service inherits
+    # the base healthcheck, which has no command, and Podman refuses to create it.
+    healthcheck:
+      disable: true
