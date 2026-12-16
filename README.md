@@ -67,6 +67,16 @@ The images run on Docker or on Podman.
 The same images, with the same tags and digests, are available from the mirror
 `ghcr.io/openvoiceos/ovos-docker`. Use the mirror if Docker Hub limits your pulls.
 
+### Host user ID
+
+The images run as user `ovos`, uid and gid 1000 (the `USER_UID` and `USER_GID` build
+arguments). With Docker, give that uid read and write access to the bind-mounted
+directories. With rootless Podman the compose files use
+`userns_mode: keep-id:uid=${OVOS_USER_UID:-1000},gid=${OVOS_USER_GID:-1000}`, which maps
+the user who runs `podman` onto that image user, so a host uid other than 1000 works with
+no change and the files belong to that user. Set `OVOS_USER_UID` and `OVOS_USER_GID` only
+if you built the images with other ids.
+
 ### Tags
 
 | Tag | Content |
