@@ -19,6 +19,10 @@ variable "UV_PRERELEASE"     { default = "allow" }
 variable "VERSION"           { default = "alpha" }
 variable "BUILD_DATE"        { default = "1970-01-01T00:00:00Z" }
 variable "GIT_SHA"           { default = "unknown" }
+# The user inside the images. Every image must be built with the same ids: the compose
+# files map the host user onto them (OVOS_USER_UID and OVOS_USER_GID).
+variable "USER_UID"          { default = "1000" }
+variable "USER_GID"          { default = "1000" }
 # Git ref (branch, tag or commit SHA) of OpenVoiceOS/ovos-releases to take constraints-${CHANNEL}.txt from.
 # Passing a commit SHA makes the build reproducible and busts the layer cache when the constraints change.
 variable "OVOS_RELEASES_REF" { default = "main" }
@@ -112,6 +116,8 @@ target "common" {
     OVOS_CHANNEL      = "${CHANNEL}"
     UV_PRERELEASE     = "${UV_PRERELEASE}"
     OVOS_RELEASES_REF = "${OVOS_RELEASES_REF}"
+    USER_UID          = "${USER_UID}"
+    USER_GID          = "${USER_GID}"
   }
 
   # SBOM + provenance, embedded in the image index

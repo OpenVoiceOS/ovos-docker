@@ -179,6 +179,28 @@ env:
       - docker-compose.skills.yml
       - docker-compose.windows.yml
       - docker-compose.yml
+  OVOS_USER_GID:
+    required: false
+    compose_files:
+      - docker-compose.gui.yml
+      - docker-compose.hivemind.yml
+      - docker-compose.macos.yml
+      - docker-compose.server.yml
+      - docker-compose.skills-extra.yml
+      - docker-compose.skills.yml
+      - docker-compose.windows.yml
+      - docker-compose.yml
+  OVOS_USER_UID:
+    required: false
+    compose_files:
+      - docker-compose.gui.yml
+      - docker-compose.hivemind.yml
+      - docker-compose.macos.yml
+      - docker-compose.server.yml
+      - docker-compose.skills-extra.yml
+      - docker-compose.skills.yml
+      - docker-compose.windows.yml
+      - docker-compose.yml
   PULL_POLICY:
     required: false
     compose_files:

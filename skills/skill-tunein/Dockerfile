@@ -31,7 +31,11 @@ LABEL io.openvoiceos.constraints.ref="${OVOS_RELEASES_REF}"
 
 ADD --chmod=0644 https://raw.githubusercontent.com/OpenVoiceOS/ovos-releases/${OVOS_RELEASES_REF}/constraints-${OVOS_CHANNEL}.txt /tmp/constraints.txt
 
-RUN --mount=type=cache,target=/home/ovos/.cache/uv,uid=1000,gid=1000,sharing=locked \
+ARG USER=ovos
+ARG USER_UID=1000
+ARG USER_GID=1000
+
+RUN --mount=type=cache,target=/home/${USER}/.cache/uv,uid=${USER_UID},gid=${USER_GID},sharing=locked \
     uv pip install --prerelease=${UV_PRERELEASE} ovos-skill-tunein -c /tmp/constraints.txt
 
 # The id this skill's package registers, saved for the launcher and the health check

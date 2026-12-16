@@ -26,6 +26,8 @@ LABEL io.openvoiceos.constraints.ref="${OVOS_RELEASES_REF}"
 ARG BRANCH_OVOS=master
 ARG BRANCH_MYCROFT=dev
 ARG USER=ovos
+ARG USER_UID=1000
+ARG USER_GID=1000
 
 ENV DEBIAN_FRONTEND=noninteractive
 ENV LOTTIE_DIR=/opt/lottie
@@ -62,7 +64,8 @@ RUN --mount=type=cache,target=/var/cache/apt,sharing=locked \
     && cmake .. -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Release -DKDE_INSTALL_LIBDIR=lib -DKDE_INSTALL_USE_QT_SYS_PATHS=ON \
     && make -j "$(nproc)" \
     && make install \
-    && useradd --no-log-init $USER -m -c "OpenVoiceOS user" \
+    && groupadd --gid "$USER_GID" "$USER" \
+    && useradd --no-log-init --uid "$USER_UID" --gid "$USER_GID" -m -c "OpenVoiceOS user" "$USER" \
     && mkdir -p "/home/${USER}/.local/share/OpenVoiceOS/OvosShell" "/home/${USER}/.cache/gui_files" "/home/${USER}/.config/qt5ct" \
     && chown "${USER}:${USER}" -R "/home/${USER}" \
     && apt-get --purge remove -y git-core build-essential cmake gettext pkg-config pkg-kde-tools \
