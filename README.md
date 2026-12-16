@@ -70,7 +70,7 @@ The same images, with the same tags and digests, are available from the mirror
 ### Host user ID
 
 The images run as user `ovos`, uid and gid 1000 (the `USER_UID` and `USER_GID` build
-arguments). With Docker, give that uid read and write access to the bind-mounted
+arguments), except `ovos-phal-admin`, which runs as root and is not affected by them. With Docker, give that uid read and write access to the bind-mounted
 directories. With rootless Podman the compose files use
 `userns_mode: keep-id:uid=${OVOS_USER_UID:-1000},gid=${OVOS_USER_GID:-1000}`, which maps
 the user who runs `podman` onto that image user, so a host uid other than 1000 works with
