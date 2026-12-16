@@ -37,6 +37,7 @@ jobs:
       - run: python3 scripts/test_dockerfile_ids.py
       # a container started by rootless Podman cannot lower its OOM score
       - run: python3 scripts/test_compose_rootless.py
+      - run: python3 scripts/test_compose_hivemind.py
 
   select:
     name: Affected targets
