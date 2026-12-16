@@ -140,7 +140,30 @@ services:
       ovos_core:
         condition: service_started
     healthcheck:
-      test: ["CMD", "pgrep", "-f", "hivemind-listener"]
+      # Healthy when a transport of server.json accepts a connection. The image has no
+      # pgrep, and hivemind-core can keep running with every listener dead.
+      test:
+        - CMD
+        - python3
+        - -c
+        - |
+          import socket, sys
+          from pathlib import Path
+          from json_database import load_commented_json
+          path = Path.home() / ".config/hivemind-core/server.json"
+          config = load_commented_json(str(path)) if path.exists() else {}
+          transports = config.get("network_protocol") or {"default": {"port": 5678}}
+          for transport in transports.values():
+              if not isinstance(transport, dict) or not transport.get("port"):
+                  continue
+              host = transport.get("host") or "0.0.0.0"
+              host = {"0.0.0.0": "127.0.0.1", "::": "::1"}.get(host, host)
+              try:
+                  socket.create_connection((host, int(transport["port"])), timeout=5).close()
+              except OSError:
+                  continue
+              sys.exit(0)
+          sys.exit("no hivemind-core listener accepts connections")
       interval: 30s
       timeout: 10s
       retries: 3
