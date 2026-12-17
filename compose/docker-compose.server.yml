@@ -61,6 +61,12 @@ volumes:
   ovos_local_state:
     name: ovos_local_state
     driver: local
+  hivemind_core_config:
+    name: hivemind_core_config
+    driver: local
+  hivemind_core_share:
+    name: hivemind_core_share
+    driver: local
 
 services:
   ovos_messagebus:
@@ -136,6 +142,10 @@ services:
     volumes:
       - ${HIVEMIND_CONFIG_FOLDER}:/home/${HIVEMIND_USER}/.config/hivemind:z
       - ${HIVEMIND_SHARE_FOLDER}:/home/${HIVEMIND_USER}/.local/share/hivemind:z
+      # hivemind-core keeps server.json and the client database here. Shared, so the CLI
+      # manages the clients the listener serves, and kept when the containers are recreated.
+      - hivemind_core_config:/home/${HIVEMIND_USER}/.config/hivemind-core
+      - hivemind_core_share:/home/${HIVEMIND_USER}/.local/share/hivemind-core
     depends_on:
       ovos_core:
         condition: service_started
@@ -184,6 +194,10 @@ services:
     volumes:
       - ${HIVEMIND_CONFIG_FOLDER}:/home/${HIVEMIND_USER}/.config/hivemind:z
       - ${HIVEMIND_SHARE_FOLDER}:/home/${HIVEMIND_USER}/.local/share/hivemind:z
+      # hivemind-core keeps server.json and the client database here. Shared, so the CLI
+      # manages the clients the listener serves, and kept when the containers are recreated.
+      - hivemind_core_config:/home/${HIVEMIND_USER}/.config/hivemind-core
+      - hivemind_core_share:/home/${HIVEMIND_USER}/.local/share/hivemind-core
     depends_on:
       hivemind_listener:
         condition: service_started

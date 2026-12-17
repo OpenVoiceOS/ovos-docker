@@ -49,11 +49,23 @@ x-hivemind-base: &hivemind-base
   volumes:
     - ${HIVEMIND_CONFIG_FOLDER}:/home/${HIVEMIND_USER}/.config/hivemind:z
     - ${HIVEMIND_SHARE_FOLDER}:/home/${HIVEMIND_USER}/.local/share/hivemind:z
+    # hivemind-core keeps server.json and the client database here. Shared, so the CLI
+    # manages the clients the listener serves, and kept when the containers are recreated.
+    - hivemind_core_config:/home/${HIVEMIND_USER}/.config/hivemind-core
+    - hivemind_core_share:/home/${HIVEMIND_USER}/.local/share/hivemind-core
   healthcheck:
     interval: 30s
     timeout: 10s
     retries: 3
     start_period: 15s
+
+volumes:
+  hivemind_core_config:
+    name: hivemind_core_config
+    driver: local
+  hivemind_core_share:
+    name: hivemind_core_share
+    driver: local
 
 services:
   hivemind_listener:
