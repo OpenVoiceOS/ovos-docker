@@ -39,6 +39,8 @@ jobs:
       # a container started by rootless Podman cannot lower its OOM score
       - run: python3 scripts/test_compose_rootless.py
       - run: python3 scripts/test_compose_hivemind.py
+      # the smoke test only runs on publish, so its ownership rule is checked here
+      - run: python3 scripts/test_smoke.py
 
   select:
     name: Affected targets
