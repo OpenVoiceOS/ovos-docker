@@ -14,15 +14,20 @@ python -c "import websocket"   # ovos-hc (HEALTHCHECK) dependency
 
 # The user must own its home and its virtualenv, whatever ids the image was built with
 # (USER_UID and USER_GID): the compose files map the host user onto it, so a home or a
-# venv left to another id cannot be written to.
-for dir in "$HOME" "${VIRTUAL_ENV:-$HOME/.venv}"; do
-  [ -d "$dir" ] || continue
-  if [ "$(stat -c %u:%g "$dir")" != "$(id -u):$(id -g)" ]; then
-    echo "$dir belongs to $(stat -c %u:%g "$dir"), not to the image user $(id -u):$(id -g)"
-    exit 1
-  fi
-done
-echo "image user $(id -u):$(id -g) owns its home and virtualenv"
+# venv left to another id cannot be written to. An image that runs as root (phal-admin)
+# can write to both whoever owns them, and inherits its venv from a non-root image.
+if [ "$(id -u)" -eq 0 ]; then
+  echo "image user is root: no ownership to check"
+else
+  for dir in "$HOME" "${VIRTUAL_ENV:-$HOME/.venv}"; do
+    [ -d "$dir" ] || continue
+    if [ "$(stat -c %u:%g "$dir")" != "$(id -u):$(id -g)" ]; then
+      echo "$dir belongs to $(stat -c %u:%g "$dir"), not to the image user $(id -u):$(id -g)"
+      exit 1
+    fi
+  done
+  echo "image user $(id -u):$(id -g) owns its home and virtualenv"
+fi
 
 for f in /usr/local/bin/entrypoint.sh /usr/local/bin/skill-entrypoint.sh; do
   if [ -f "$f" ]; then
