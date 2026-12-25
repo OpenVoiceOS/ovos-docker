@@ -31,8 +31,8 @@ graph LR
 
 ## Image contents
 
-The builds install the Python packages with the constraints file of the channel,
-`constraints-<channel>.txt` from
+Except in `ovos-base` and `ovos-sound-base`, the builds install the Python packages with the
+constraints file of the channel, `constraints-<channel>.txt` from
 [ovos-releases](https://github.com/OpenVoiceOS/ovos-releases).
 
 | Image | Built from | Main Python packages |

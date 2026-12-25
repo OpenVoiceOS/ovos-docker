@@ -33,8 +33,8 @@ A pull request stops after step 1, because it pushes no image.
 2. It checks the platform and the constraints label of each pushed image.
 3. It runs `scripts/ci/smoke.sh` in each image. The script checks the installed packages with
    `pip check`, the user ownership and the programs that the image starts.
-4. It scans the images for critical and high vulnerabilities. The result does not stop the
-   publish.
+4. It scans the `amd64` images for critical and high vulnerabilities that have a fix. The
+   result does not stop the publish.
 5. For each image that passed on the two architectures, it makes the channel tag and the
    `<channel>-YYYYMMDD` tag.
 6. It signs the image with cosign, with the GitHub identity of the run and no key.

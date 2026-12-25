@@ -61,7 +61,7 @@ Give one or more names to `-T`, separated by spaces in one argument. The groups 
 | `TAG` | `alpha` | Image tag |
 | `LATEST_TAG` | `latest` | Second tag when `TAG` is `stable` |
 | `CHANNEL` | `alpha` | Constraints file to use |
-| `UV_PRERELEASE` | `allow` | Prerelease policy of the installs |
+| `UV_PRERELEASE` | `allow` | Prerelease policy of the installs in `ovos-core`, `ovos-listener` and `ovos-skill-tunein`. The other images do not read it |
 | `OVOS_RELEASES_REF` | `main` | Commit, branch or tag of `ovos-releases` |
 | `CACHE_REPO` | `ghcr.io/openvoiceos/ovos-docker-cache` | Registry build cache |
 | `CACHE_TO` | empty | `min` or `max` exports the cache |
@@ -72,7 +72,8 @@ Give one or more names to `-T`, separated by spaces in one argument. The groups 
 | `USER_UID` | `1000` | User id of the image user |
 | `USER_GID` | `1000` | Group id of the image user |
 
-`VERSION` takes the value of `TAG` in `scripts/bake.sh`.
+`VERSION` is the version label of the image. When it is not set, `scripts/bake.sh` uses the
+`TAG` environment variable, or `alpha`. The `-t` option does not change it, so give `-v` too.
 
 For the `testing` and `stable` channels, set the channel, the tag and the prerelease policy
 together:

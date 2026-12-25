@@ -159,7 +159,11 @@ script = read("scripts/bake.sh")
 actual = dict(re.findall(r'^variable "([A-Z_]+)"\s*\{ default = "([^"]*)" \}', bake, re.M))
 actual.update(re.findall(r'^([A-Z_]+)="\$\{[A-Z_]+:-([^}$]*)\}"', script, re.M))
 documented = {ticks(r[0])[0]: (ticks(r[1]) or [""])[0] for r in rows("docs/build.md", "Variable")}
-check("build.md variable defaults", documented, {name: actual.get(name) for name in documented})
+# Not rows of the table: VERSION has its own paragraph, bake.sh sets BUILD_DATE and GIT_SHA,
+# and options set PUSH, LOAD and CACHE_FROM.
+not_in_table = {"VERSION", "BUILD_DATE", "GIT_SHA", "PUSH", "LOAD", "CACHE_FROM"}
+check("build.md variable defaults", dict(sorted(documented.items())),
+      {name: value for name, value in sorted(actual.items()) if name not in not_in_table})
 
 # options of bake.sh
 documented = [option for r in rows("docs/build.md", "Option") for option in ticks(r[0])]
