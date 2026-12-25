@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compare the lists in README.md and docs/ with the source files. Standard library only."""
+"""Compare README.md, AGENTS.md and docs/ with the source files. Standard library only."""
 import re
 import sys
 from pathlib import Path
@@ -80,6 +80,26 @@ for text in compose.values():
 documented = {ticks(r[0])[0]: set(ticks(r[1])) for r in rows("docs/configuration.md", "Variable")}
 check("configuration.md compose variables and defaults",
       dict(sorted(documented.items())), dict(sorted(defaults.items())))
+
+# compose files and env files that README.md and platforms.md name
+known = set(compose) | {p.name for p in (ROOT / "compose").glob(".env*")} | {".env"}
+for page in ("README.md", "docs/platforms.md"):
+    named = sorted(set(re.findall(r"docker-compose[\w.-]*\.yml|(?<![\w.])\.env[\w.-]*\w|(?<![\w.])\.env\b", read(page))))
+    check(f"{page} compose and env files", named, [n for n in named if n in known])
+
+# settings of the Raspberry Pi env file that platforms.md names
+settings = re.findall(r"`([A-Z_]+=[^`\s]+)`", read("docs/platforms.md"))
+env_lines = read("compose/.env-raspberrypi").splitlines()
+check("docs/platforms.md env settings", settings, [s for s in settings if s in env_lines])
+
+# image references of README.md
+workflow = read(".github/workflows/build-images.yml")
+channels = re.search(r"options: \[(alpha[^\]]*)\]", workflow).group(1).split(", ") + ["latest"]
+registries = [re.search(r'^variable "REGISTRY"\s*\{ default = "([^"]+)"', bake, re.M).group(1),
+              re.search(r"default: (ghcr\.io/\S+)", workflow).group(1)]
+published = {f"{r}/ovos-{t}:{c}" for r in registries for t in targets for c in channels}
+named = re.findall(r"(?:docker|ghcr)\.io/[\w./-]+:\w+", read("README.md"))
+check("README.md image references", named, [n for n in named if n in published])
 
 # list files of the entrypoints
 actual = {}
