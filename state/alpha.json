@@ -255,9 +255,9 @@
    "repo": "docker.io/smartgic/ovos-cli"
   },
   "core": {
-   "built": "2026-12-28T23:03:21Z",
-   "constraints_ref": "068174129ddc7a5c8ad252ef4724c0dad604c7c0",
-   "digest": "sha256:071c91a0e841b8322a2cdde77a2c977ffcfe91300fc41f861cf383eaf9e3a1d7",
+   "built": "2026-12-29T01:51:11Z",
+   "constraints_ref": "8e35edff5bf13b26eb783a6888945f7945db4e04",
+   "digest": "sha256:c15445dbace46a96841ae4e639b04faa82c242fb359c92587de5d358bc7d5745",
    "mirror": "ghcr.io/openvoiceos/ovos-docker/ovos-core",
    "packages": [
     "CacheControl",
@@ -908,9 +908,9 @@
    "repo": "docker.io/smartgic/ovos-plugin-ggwave"
   },
   "skill-alerts": {
-   "built": "2026-12-28T23:03:21Z",
-   "constraints_ref": "068174129ddc7a5c8ad252ef4724c0dad604c7c0",
-   "digest": "sha256:99c91d0689dffc1cbba2280c16406d33571ad6bf100f51d6dbb51c8aa926cacc",
+   "built": "2026-12-29T01:51:11Z",
+   "constraints_ref": "8e35edff5bf13b26eb783a6888945f7945db4e04",
+   "digest": "sha256:a49881ac07b8dcd42a0234bb228855665aff20730cd93b64bb58a978dcfaf875",
    "mirror": "ghcr.io/openvoiceos/ovos-docker/ovos-skill-alerts",
    "packages": [
     "CacheControl",
@@ -1058,9 +1058,9 @@
    "repo": "docker.io/smartgic/ovos-skill-alerts"
   },
   "skill-base": {
-   "built": "2026-12-28T23:03:21Z",
-   "constraints_ref": "068174129ddc7a5c8ad252ef4724c0dad604c7c0",
-   "digest": "sha256:2481e5aff3f6a59d43bbeaa647a0747614067026263e508b37e1d0f448587832",
+   "built": "2026-12-29T01:51:11Z",
+   "constraints_ref": "8e35edff5bf13b26eb783a6888945f7945db4e04",
+   "digest": "sha256:cea95f67126ef6497b222cdd4c3859f731a54b938988b0ebfc3cfb460a1edc97",
    "mirror": "ghcr.io/openvoiceos/ovos-docker/ovos-skill-base",
    "packages": [
     "CacheControl",
@@ -1197,9 +1197,9 @@
    "repo": "docker.io/smartgic/ovos-skill-base"
   },
   "skill-camera": {
-   "built": "2026-12-28T23:03:21Z",
-   "constraints_ref": "068174129ddc7a5c8ad252ef4724c0dad604c7c0",
-   "digest": "sha256:d66469c374f04c04cef3a59f30caecaff0314f74ad95a6538e5704f0048f7126",
+   "built": "2026-12-29T01:51:11Z",
+   "constraints_ref": "8e35edff5bf13b26eb783a6888945f7945db4e04",
+   "digest": "sha256:67abf1c29f41253b0412f12fe4bcdee45e6590b6f41d1757f7f23dcc89115ada",
    "mirror": "ghcr.io/openvoiceos/ovos-docker/ovos-skill-camera",
    "packages": [
     "CacheControl",
@@ -1337,9 +1337,9 @@
    "repo": "docker.io/smartgic/ovos-skill-camera"
   },
   "skill-date-time": {
-   "built": "2026-12-28T23:03:21Z",
-   "constraints_ref": "068174129ddc7a5c8ad252ef4724c0dad604c7c0",
-   "digest": "sha256:f84fa2b63068a73e38cb441cd0d5a2f88c9cab51962d239873e2f1e21f2ca534",
+   "built": "2026-12-29T01:51:11Z",
+   "constraints_ref": "8e35edff5bf13b26eb783a6888945f7945db4e04",
+   "digest": "sha256:2b37d6737fa8c6e121e738091d9210f4b01352c2d410e96355a8ea02503a45cf",
    "mirror": "ghcr.io/openvoiceos/ovos-docker/ovos-skill-date-time",
    "packages": [
     "CacheControl",
@@ -1489,9 +1489,9 @@
    "repo": "docker.io/smartgic/ovos-skill-date-time"
   },
   "skill-duckduckgo": {
-   "built": "2026-12-28T23:03:21Z",
-   "constraints_ref": "068174129ddc7a5c8ad252ef4724c0dad604c7c0",
-   "digest": "sha256:193c4810e9fda8519cba21732fd8a5f3dcd759a3a58a7756fc2ea4a4b79699d1",
+   "built": "2026-12-29T01:51:11Z",
+   "constraints_ref": "8e35edff5bf13b26eb783a6888945f7945db4e04",
+   "digest": "sha256:0b07e5d7017a8e05ef8e86545d3e0324e2d56b88b3706436cc7f10abad2f0477",
    "mirror": "ghcr.io/openvoiceos/ovos-docker/ovos-skill-duckduckgo",
    "packages": [
     "CacheControl",
@@ -1631,9 +1631,9 @@
    "repo": "docker.io/smartgic/ovos-skill-duckduckgo"
   },
   "skill-easter-eggs": {
-   "built": "2026-12-28T23:03:21Z",
-   "constraints_ref": "068174129ddc7a5c8ad252ef4724c0dad604c7c0",
-   "digest": "sha256:934509657c459e3b4b5e50bbd88d79a79a00d64b0d781cba080f91b36248291a",
+   "built": "2026-12-29T01:51:11Z",
+   "constraints_ref": "8e35edff5bf13b26eb783a6888945f7945db4e04",
+   "digest": "sha256:a7d387774e55d6776d59d1cfb5345986731686420b22786922d02cf2c702c722",
    "mirror": "ghcr.io/openvoiceos/ovos-docker/ovos-skill-easter-eggs",
    "packages": [
     "CacheControl",
@@ -1772,9 +1772,9 @@
    "repo": "docker.io/smartgic/ovos-skill-easter-eggs"
   },
   "skill-fallback-unknown": {
-   "built": "2026-12-28T23:03:21Z",
-   "constraints_ref": "068174129ddc7a5c8ad252ef4724c0dad604c7c0",
-   "digest": "sha256:ad738a04bc295ec775252ae44263f4bc99734f3697a6a7cb104ba9b7b163c714",
+   "built": "2026-12-29T01:51:11Z",
+   "constraints_ref": "8e35edff5bf13b26eb783a6888945f7945db4e04",
+   "digest": "sha256:8c37f6165e32bdce91aba3692061bc48d99c8d6ffbfb8e9c21aeef2bfcd44d2a",
    "mirror": "ghcr.io/openvoiceos/ovos-docker/ovos-skill-fallback-unknown",
    "packages": [
     "CacheControl",
@@ -1912,9 +1912,9 @@
    "repo": "docker.io/smartgic/ovos-skill-fallback-unknown"
   },
   "skill-ggwave": {
-   "built": "2026-12-28T23:03:21Z",
-   "constraints_ref": "068174129ddc7a5c8ad252ef4724c0dad604c7c0",
-   "digest": "sha256:b6b67803d35342a4f892e801b8ba69cc10c365380af20b093564a4bfc29529c5",
+   "built": "2026-12-29T01:51:11Z",
+   "constraints_ref": "8e35edff5bf13b26eb783a6888945f7945db4e04",
+   "digest": "sha256:3c0a64650dc2e9b5b1f4e042c59dd27bf9fbe28a8fa612414e7783697ea0edc4",
    "mirror": "ghcr.io/openvoiceos/ovos-docker/ovos-skill-ggwave",
    "packages": [
     "CacheControl",
@@ -2052,9 +2052,9 @@
    "repo": "docker.io/smartgic/ovos-skill-ggwave"
   },
   "skill-hello-world": {
-   "built": "2026-12-28T23:03:21Z",
-   "constraints_ref": "068174129ddc7a5c8ad252ef4724c0dad604c7c0",
-   "digest": "sha256:8ee53be3200a08a2829f88c4865e84387fdeafa78e40558a00359b2076934ebe",
+   "built": "2026-12-29T01:51:11Z",
+   "constraints_ref": "8e35edff5bf13b26eb783a6888945f7945db4e04",
+   "digest": "sha256:28418e4398be9a89bd32d274542672b364a3e7c1de629e75e8acba392b786412",
    "mirror": "ghcr.io/openvoiceos/ovos-docker/ovos-skill-hello-world",
    "packages": [
     "CacheControl",
@@ -2192,9 +2192,9 @@
    "repo": "docker.io/smartgic/ovos-skill-hello-world"
   },
   "skill-homeassistant": {
-   "built": "2026-12-28T23:03:21Z",
-   "constraints_ref": "068174129ddc7a5c8ad252ef4724c0dad604c7c0",
-   "digest": "sha256:0fdefb79c0dd9dd9b56920167661ccb0ffd259b829581beb8934def6676fce7b",
+   "built": "2026-12-29T01:51:11Z",
+   "constraints_ref": "8e35edff5bf13b26eb783a6888945f7945db4e04",
+   "digest": "sha256:86d9145c1f17f2db1600e229a13ad8979124b3b5ce0fb3e9f76671f7fc266dd1",
    "mirror": "ghcr.io/openvoiceos/ovos-docker/ovos-skill-homeassistant",
    "packages": [
     "CacheControl",
@@ -2333,9 +2333,9 @@
    "repo": "docker.io/smartgic/ovos-skill-homeassistant"
   },
   "skill-jokes": {
-   "built": "2026-12-28T23:03:21Z",
-   "constraints_ref": "068174129ddc7a5c8ad252ef4724c0dad604c7c0",
-   "digest": "sha256:3dab6dc26861b8d2cc96dc9ffa6e4430f672a5cfefa84a9cb33a5d5a33a71b36",
+   "built": "2026-12-29T01:51:11Z",
+   "constraints_ref": "8e35edff5bf13b26eb783a6888945f7945db4e04",
+   "digest": "sha256:690de2e5b2777fb7cf29d35b0b340785bccd7a6bd5d7d3518abeb64195509c73",
    "mirror": "ghcr.io/openvoiceos/ovos-docker/ovos-skill-jokes",
    "packages": [
     "CacheControl",
@@ -2473,9 +2473,9 @@
    "repo": "docker.io/smartgic/ovos-skill-jokes"
   },
   "skill-parrot": {
-   "built": "2026-12-28T23:03:21Z",
-   "constraints_ref": "068174129ddc7a5c8ad252ef4724c0dad604c7c0",
-   "digest": "sha256:c4d13e35b7359e7ef8dc2442c61597c32a34a5ede07a6048ddefd0602f5033fa",
+   "built": "2026-12-29T01:51:11Z",
+   "constraints_ref": "8e35edff5bf13b26eb783a6888945f7945db4e04",
+   "digest": "sha256:7c9253d269769741318bd8775988620e74ce0ea3b02974d72c7aa521acd76fa1",
    "mirror": "ghcr.io/openvoiceos/ovos-docker/ovos-skill-parrot",
    "packages": [
     "CacheControl",
@@ -2613,9 +2613,9 @@
    "repo": "docker.io/smartgic/ovos-skill-parrot"
   },
   "skill-personal": {
-   "built": "2026-12-28T23:03:21Z",
-   "constraints_ref": "068174129ddc7a5c8ad252ef4724c0dad604c7c0",
-   "digest": "sha256:c8cf4b689a6b539777fff7e45884a1b4799e12a90fd81024e3d9dea20d4f7eaf",
+   "built": "2026-12-29T01:51:11Z",
+   "constraints_ref": "8e35edff5bf13b26eb783a6888945f7945db4e04",
+   "digest": "sha256:e433a5c4aca6316a3707b99c4ddba9c832d710c7d1ae06ec5454a4d728aa2df7",
    "mirror": "ghcr.io/openvoiceos/ovos-docker/ovos-skill-personal",
    "packages": [
     "CacheControl",
@@ -2753,9 +2753,9 @@
    "repo": "docker.io/smartgic/ovos-skill-personal"
   },
   "skill-randomness": {
-   "built": "2026-12-28T23:03:21Z",
-   "constraints_ref": "068174129ddc7a5c8ad252ef4724c0dad604c7c0",
-   "digest": "sha256:7dfd51832f52d3d4c82c90f9800486cb346418410fe6a8761cbba660e04e3723",
+   "built": "2026-12-29T01:51:11Z",
+   "constraints_ref": "8e35edff5bf13b26eb783a6888945f7945db4e04",
+   "digest": "sha256:ad80bdfd20e39871f82e2918ffe69534f9bdc659c491c9cce5cf6f3e35c02958",
    "mirror": "ghcr.io/openvoiceos/ovos-docker/ovos-skill-randomness",
    "packages": [
     "CacheControl",
@@ -2893,9 +2893,9 @@
    "repo": "docker.io/smartgic/ovos-skill-randomness"
   },
   "skill-tunein": {
-   "built": "2026-12-28T23:03:21Z",
-   "constraints_ref": "068174129ddc7a5c8ad252ef4724c0dad604c7c0",
-   "digest": "sha256:7145ea1b501ec15bcd4e23af083fb6e211d5e89b6e348df5c488de7ba82ba2e9",
+   "built": "2026-12-29T01:51:11Z",
+   "constraints_ref": "8e35edff5bf13b26eb783a6888945f7945db4e04",
+   "digest": "sha256:73ef363398c5d2f6e0610455163596e75ff42c0d2d2f4c917fd3d931a6404d9a",
    "mirror": "ghcr.io/openvoiceos/ovos-docker/ovos-skill-tunein",
    "packages": [
     "CacheControl",
@@ -3034,9 +3034,9 @@
    "repo": "docker.io/smartgic/ovos-skill-tunein"
   },
   "skill-volume": {
-   "built": "2026-12-28T23:03:21Z",
-   "constraints_ref": "068174129ddc7a5c8ad252ef4724c0dad604c7c0",
-   "digest": "sha256:8ab523b8ca073d1cb6bf8397c6cad27838df843a7da824da82ffd5c4e834a06f",
+   "built": "2026-12-29T01:51:11Z",
+   "constraints_ref": "8e35edff5bf13b26eb783a6888945f7945db4e04",
+   "digest": "sha256:b58a60e628019b6903c3c9e28614ed364aa3dc18ce68b86f4a8781e49a695f3d",
    "mirror": "ghcr.io/openvoiceos/ovos-docker/ovos-skill-volume",
    "packages": [
     "CacheControl",
@@ -3174,9 +3174,9 @@
    "repo": "docker.io/smartgic/ovos-skill-volume"
   },
   "skill-weather": {
-   "built": "2026-12-28T23:03:21Z",
-   "constraints_ref": "068174129ddc7a5c8ad252ef4724c0dad604c7c0",
-   "digest": "sha256:1d4b020067facebf38c40c97e7254b6304481f41abdc11690162a036e96becb6",
+   "built": "2026-12-29T01:51:11Z",
+   "constraints_ref": "8e35edff5bf13b26eb783a6888945f7945db4e04",
+   "digest": "sha256:a8c68e8a6a985ff6de32f1b2ed7e08af4e2c22cdf7dbf9075469c4303ce4f49b",
    "mirror": "ghcr.io/openvoiceos/ovos-docker/ovos-skill-weather",
    "packages": [
     "CacheControl",
@@ -3320,9 +3320,9 @@
    "repo": "docker.io/smartgic/ovos-skill-weather"
   },
   "skill-wikihow": {
-   "built": "2026-12-28T23:03:21Z",
-   "constraints_ref": "068174129ddc7a5c8ad252ef4724c0dad604c7c0",
-   "digest": "sha256:9f930ce587fa2cfd07cae65ddd4e2f85f1cafde1528e0ba9ec7ac8e5e6e031ed",
+   "built": "2026-12-29T01:51:11Z",
+   "constraints_ref": "8e35edff5bf13b26eb783a6888945f7945db4e04",
+   "digest": "sha256:745e3e676ce74fd54b8ac1b88786bf8a8d741604815a496b842d8dd372cd23bd",
    "mirror": "ghcr.io/openvoiceos/ovos-docker/ovos-skill-wikihow",
    "packages": [
     "CacheControl",
@@ -3468,9 +3468,9 @@
    "repo": "docker.io/smartgic/ovos-skill-wikihow"
   },
   "skill-wikipedia": {
-   "built": "2026-12-28T23:03:21Z",
-   "constraints_ref": "068174129ddc7a5c8ad252ef4724c0dad604c7c0",
-   "digest": "sha256:9e9c5f32270eca21b10161c6fe4c39ef7ea3613f1175f85e7eb500f76a509bcf",
+   "built": "2026-12-29T01:51:11Z",
+   "constraints_ref": "8e35edff5bf13b26eb783a6888945f7945db4e04",
+   "digest": "sha256:f18eb6fb13a99ac3e403530cef177d914a205fd520262259577e7126d4e50cfe",
    "mirror": "ghcr.io/openvoiceos/ovos-docker/ovos-skill-wikipedia",
    "packages": [
     "CacheControl",
@@ -3609,9 +3609,9 @@
    "repo": "docker.io/smartgic/ovos-skill-wikipedia"
   },
   "skill-wolfie": {
-   "built": "2026-12-28T23:03:21Z",
-   "constraints_ref": "068174129ddc7a5c8ad252ef4724c0dad604c7c0",
-   "digest": "sha256:6bf30906ee2d86eb38e7e5176f0bb6fe9730c5220d30d4a3f07a8f31642c3405",
+   "built": "2026-12-29T01:51:11Z",
+   "constraints_ref": "8e35edff5bf13b26eb783a6888945f7945db4e04",
+   "digest": "sha256:60c3fbbfb177a2889cc1b42dd5ee5e4c4b30803965ac7ff40ba1ecffad05a804",
    "mirror": "ghcr.io/openvoiceos/ovos-docker/ovos-skill-wolfie",
    "packages": [
     "CacheControl",
@@ -3750,9 +3750,9 @@
    "repo": "docker.io/smartgic/ovos-skill-wolfie"
   },
   "skill-wordnet": {
-   "built": "2026-12-28T23:03:21Z",
-   "constraints_ref": "068174129ddc7a5c8ad252ef4724c0dad604c7c0",
-   "digest": "sha256:13b1b30d14ecf792fcf631cb21731d81fded922ed164fe79406d50a0b8aa3c44",
+   "built": "2026-12-29T01:51:11Z",
+   "constraints_ref": "8e35edff5bf13b26eb783a6888945f7945db4e04",
+   "digest": "sha256:dc02560e55b8c5da55b4bd6c7f5ad02bf9f1340d3d90863da5d5a04095682c32",
    "mirror": "ghcr.io/openvoiceos/ovos-docker/ovos-skill-wordnet",
    "packages": [
     "CacheControl",
@@ -3934,6 +3934,6 @@
    "repo": "docker.io/smartgic/ovos-sound-base"
   }
  },
- "ovos_releases_ref": "068174129ddc7a5c8ad252ef4724c0dad604c7c0",
- "updated": "2026-12-28T23:03:21Z"
+ "ovos_releases_ref": "8e35edff5bf13b26eb783a6888945f7945db4e04",
+ "updated": "2026-12-29T01:51:11Z"
 }
